@@ -1,0 +1,337 @@
+{
+    "parfums": [
+        {
+            "name": "Armani Code",
+            "brand": "Giorgio Armani",
+            "description": "Armani Code é uma linha de fragrâncias masculinas que reinterpreta a sedução e a elegância de forma moderna, com versões que variam entre âmbar especiado, aromático e oriental.",
+            "notes": [
+                {
+                    "category": "Notas de Topo",
+                    "items": [
+                        "Limão",
+                        "Bergamota"
+                    ]
+                },
+                {
+                    "category": "Notas de Coração",
+                    "items": [
+                        "Anis Estrelado",
+                        "Flor de Oliveira",
+                        "Madeira Guaiac"
+                    ]
+                },
+                {
+                    "category": "Notas de Fundo",
+                    "items": [
+                        "Couro",
+                        "Fava Tonka",
+                        "Tabaco"
+                    ]
+                }
+            ],
+            "family": "Oriental Especiada",
+            "concentration": "Eau de Toilette",
+            "price": "R$ 769,00",
+            "image": "ArmaniCode.avif"
+        },
+        {
+            "name": "Le Male Le Parfum",
+            "brand": "Jean Paul Gautier",
+            "description": "Le Male Le Parfum é um perfume masculino Eau de Parfum Intense de 2020, com foco em uma fragrância oriental e amadeirada, mais intensa e sofisticada que o original.",
+            "notes": [
+                {
+                    "category": "Notas de Topo",
+                    "items": [
+                        "Cardamomo"
+                    ]
+                },
+                {
+                    "category": "Notas de Coração",
+                    "items": [
+                        "Lavanda",
+                        "Íris"
+                    ]
+                },
+                {
+                    "category": "Notas de Fundo",
+                    "items": [
+                        "Baunilha",
+                        "Notas Orientais",
+                        "Notas Amadeiradas"
+                    ]
+                }
+            ],
+            "family": "Oriental Amadeirada",
+            "concentration": "Eau de Parfum",
+            "price": "R$ 540,00",
+            "image": "LeMaleLeParfum.avif"
+        },
+        {
+            "name": "MYSLF Eau de Parfum",
+            "brand": "Yves Saint Laurent",
+            "description": "MYSLF de Yves Saint Laurent é um perfume masculino floral amadeirado, lançado em 2024, que celebra a masculinidade moderna através de um contraste entre notas frescas e amadeiradas.",
+            "notes": [
+                {
+                    "category": "Notas de Topo",
+                    "items": [
+                        "Bergamota da Calábria",
+                        "Bergamota"
+                    ]
+                },
+                {
+                    "category": "Notas de Coração",
+                    "items": [
+                        "Flor de Laranjeira Tunisiana"
+                    ]
+                },
+                {
+                    "category": "Notas de Fundo",
+                    "items": [
+                        "Ambrofix",
+                        "Patchouli"
+                    ]
+                }
+            ],
+            "family": "Aromática Floral Amadeirada",
+            "concentration": "Eau de Parfum",
+            "price": "R$ 540,00",
+            "image": "MYSLF.avif"
+        },
+        {
+            "name": "Aventus",
+            "brand": "Creed",
+            "description": "O Creed Aventus é um perfume masculino do tipo Chipre Frutado, lançado em 2010 e criado pelos perfumistas Olivier Creed e Erwin Creed.",
+            "notes": [
+                {
+                    "category": "Notas de Topo",
+                    "items": [
+                        "Bergamota",
+                        "Groselha Preta",
+                        "Maça",
+                        "Limão",
+                        "Pimenta Rosa"
+                    ]
+                },
+                {
+                    "category": "Notas de Coração",
+                    "items": [
+                        "Abacaxi",
+                        "Patchouli",
+                        "Jasmim Marroquino"
+                    ]
+                },
+                {
+                    "category": "Notas de Fundo",
+                    "items": [
+                        "Vidoeiro",
+                        "Almíscar",
+                        "Musgo de Carvalho",
+                        "Cedro",
+                        "Ambroxan"
+                    ]
+                }
+            ],
+            "family": "Frutado Chipre",
+            "concentration": "Eau de Parfum",
+            "price": "R$ 2.688,00",
+            "image": "Aventus.avif"
+        },
+        {
+            "name": "Pegasus Exclusif",
+            "brand": "Parfums de Marly",
+            "description": "Pegasus Exclusif é um perfume oriental amadeirado masculino, conhecido por sua intensidade e sofisticação, lançado em 2020 pela Parfums de Marly.",
+            "notes": [
+                {
+                    "category": "Notas de Topo",
+                    "items": [
+                        "Cardamomo",
+                        "Heliotrópo",
+                        "Pimenta Rosa",
+                        "Bergamota"
+                    ]
+                },
+                {
+                    "category": "Notas de Coração",
+                    "items": [
+                        "Amêndoa Amarga",
+                        "Lavanda",
+                        "Jasmim",
+                        "Gerânio"
+                    ]
+                },
+                {
+                    "category": "Notas de Fundo",
+                    "items": [
+                        "Baunilha",
+                        "Madeira Guaiac",
+                        "Agarwood (Oud)",
+                        "Sândalo",
+                        "Âmbar"
+                    ]
+                }
+            ],
+            "family": "Oriental Amadeirado",
+            "concentration": "Eau de Parfum",
+            "price": "R$ 2.609,00",
+            "image": "PegasusExclusif.avif"
+        },
+        {
+            "name": "Layton Exclusif",
+            "brand": "Parfums de Marly",
+            "description": "Layton Exclusif é uma fragrância da Parfums de Marly, lançada em 2017, com notas de topo que incluem amêndoa, mandarina, bergamota e notas aquosas.",
+            "notes": [
+                {
+                    "category": "Notas de Topo",
+                    "items": [
+                        "Amêndoa",
+                        "Mandarina",
+                        "Notas Aquosas",
+                        "Bergamota"
+                    ]
+                },
+                {
+                    "category": "Notas de Coração",
+                    "items": [
+                        "Civeta",
+                        "Rosa",
+                        "Gerânio",
+                        "Gardênia",
+                        "Vitória Regia"
+                    ]
+                },
+                {
+                    "category": "Notas de Fundo",
+                    "items": [
+                        "Oud de Laos",
+                        "Madeira Guaiac",
+                        "Baunilha",
+                        "Sândalo",
+                        "Âmbar",
+                        "Patchouli da Indonésia",
+                        "Musgo de Carvalho",
+                        "Pimenta Rosa"
+                    ]
+                }
+            ],
+            "family": "Oriental Amadeirado",
+            "concentration": "Eau de Parfum",
+            "price": "R$ 2.609,00",
+            "image": "LaytonExclusif.avif"
+        },
+        {
+            "name": "Vibrato",
+            "brand": "Sospiro Perfumes",
+            "description": "Vibrato Sospiro é um perfume unissex Eau de Parfum de alta perfumaria, lançado em 2022, descrito como elegante e energético, com uma abertura cítrica e floral que evolui para um coração com gengibre e notas herbais e atalcadas, e uma base amadeirada e ambarada.",
+            "notes": [
+                {
+                    "category": "Notas de Topo",
+                    "items": [
+                        "Toranja",
+                        "Bergamota",
+                        "Jasmim",
+                        "Magnólia"
+                    ]
+                },
+                {
+                    "category": "Notas de Coração",
+                    "items": [
+                        "Gengibre",
+                        "Notas Herbais",
+                        "Notas Atalcadas"
+                    ]
+                },
+                {
+                    "category": "Notas de Fundo",
+                    "items": [
+                        "Almíscar",
+                        "Cedro",
+                        "Âmbar",
+                        "Patchouli",
+                        "Raíz de Orris"
+                    ]
+                }
+            ],
+            "family": "Oriental Amadeirado",
+            "concentration": "Eau de Parfum",
+            "price": "R$ 2.499,00",
+            "image": "Vibrato.avif"
+        },
+        {
+            "name": "Dior Homme Parfum",
+            "brand": "Dior",
+            "description": "O perfume Dior Homme Parfum é uma fragrância masculina luxuosa, intensa e sensual, conhecida por sua marcante nota de íris.",
+            "notes": [
+                {
+                    "category": "Notas de Topo",
+                    "items": [
+                        "Íris da Toscana",
+                        "Laranja Italiana"
+                    ]
+                },
+                {
+                    "category": "Notas de Coração",
+                    "items": [
+                        "Couro",
+                        "Rosa"
+                    ]
+                },
+                {
+                    "category": "Notas de Fundo",
+                    "items": [
+                        "Sândalo",
+                        "Ambreta",
+                        "Agarwood (Oud)",
+                        "Cedro"
+                    ]
+                }
+            ],
+            "family": "Floral Atalcado",
+            "concentration": "Parfum",
+            "price": "R$ 925,00",
+            "image": "DiorHomme.avif"
+        },
+        {
+            "name": "Bleu de Chanel Eau de Parfum",
+            "brand": "Chanel",
+            "description": "O Bleu de Chanel Eau de Parfum é um perfume masculino da marca Chanel, lançado em 2014.",
+            "notes": [
+                {
+                    "category": "Notas de Topo",
+                    "items": [
+                        "Toranja",
+                        "Limão",
+                        "Hortelã",
+                        "Bergamota",
+                        "Pimenta Rosa",
+                        "Aldeídos",
+                        "Coentro"
+                    ]
+                },
+                {
+                    "category": "Notas de Coração",
+                    "items": [
+                        "Gengibre",
+                        "Jasmim",
+                        "Noz-moscada",
+                        "Melão"
+                    ]
+                },
+                {
+                    "category": "Notas de Fundo",
+                    "items": [
+                        "Incenso",
+                        "Âmbar",
+                        "Cedro",
+                        "Patchouli",
+                        "Madeira de Âmbar",
+                        "Ládano"
+                    ]
+                }
+            ],
+            "family": "Amadeirado Aromático",
+            "concentration": "Eau de Parfum",
+            "price": "R$ 925,00",
+            "image": "BleudeChanel.avif"
+        }
+    ]
+}

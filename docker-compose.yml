@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  json-server:
+    image: clue/json-server:latest
+    container_name: json-server
+    # monta o seu db.json dentro do container
+    volumes:
+      - ./db.json:/data/db.json:ro
+    # mapeia a porta 80 do container para 3001 na sua máquina
+    ports:
+      - '3001:80'
+    restart: unless-stopped
